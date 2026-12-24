@@ -3,7 +3,7 @@
 Final capstone project for the MS in Data Science, NYU Center for Data Science, Fall 2026.
 
 ## Poster
-[Final poster (PDF)](LINK_TO_POSTER)
+[Final poster (PDF)](https://rutuja-jadhav-github.github.io/Forecasting-US-Treasury-Yields-using-Nelsen-Siegel-Kalman-Filter/Dec10_Group16_Bluebell_Poster.pdf)
 
 
 ## About
